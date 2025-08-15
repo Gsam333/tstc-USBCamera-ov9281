@@ -1,0 +1,15 @@
+Linux
+1、设备数量获取
+2、设备信息获取：vid、pid、bcd、iproduct、iManufaturer、iserialnumber
+3、设备视频格式&分辨率列表&帧率列表获取
+4、设备视频格式&分辨率大小&帧率设置
+5、视频流获取
+6、terminal conrotl(ct) or processing unit(pu)参数读取与配置
+
+windows
+1、设备数量获取
+2、设备信息获取：vid、pid、bcd、iproduct、iManufaturer、iserialnumber
+3、设备视频格式&分辨率列表&默认帧率获取
+4、设备视频格式&分辨率大小&帧率设置
+5、视频流获取
+6、terminal conrotl(ct) or processing unit(pu)参数读取与配置
